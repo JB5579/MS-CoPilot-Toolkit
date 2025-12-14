@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.env
+.venv
+
+# Virtual Environment
+.env
+.venv
+env/
+venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.bak
+*.temp
+
+# External projects (don't commit other Calance apps)
+../Calance_Doc_Intel/
+../Calance_Edge/
+../Calance_Sales_Edge/
+../EZ-PresenterPro.v1/
+../PPTCreator/
+../crewAI-examples/
+../emailer/
+
+# Include BMAD and all project files
+# .agent/
+# .bmad/
